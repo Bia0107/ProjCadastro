@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/cad.css">
+    <script src="js/cad.js" defer></script>
+    <title>StarSchool</title>
+</head>
+<body>
+
+    <div class="formulario">
+        <form class="form-itens" id="formCad" method="post" action="processa.php" onsubmit="return validaFormulario()">
+            <h2 class="titulo">Star School</h2>
+
+            <label for="nomecad">Nome:</label>
+            <div class="input">
+                <input id="nomecad" name="nomecad" type="text" placeholder="Digite seu nome">
+            </div>
+            <br>
+
+            <label for="nasc">Nascimento:</label>
+            <div class="input">
+                <input id="nasc" name="nasc" type="date">
+            </div>
+            <br>
+
+            <label>Gênero:</label>
+            <div class="input genero-container">
+                <label>
+                    <input type="radio" name="genero" value="F">
+                    Feminino
+                </label>
+
+                <label>
+                    <input type="radio" name="genero" value="M">
+                    Masculino
+                </label>
+            </div>
+            <br>
+
+            <label for="est-civil">Estado Civil:</label>
+            <select name="est-civil" id="est-civil">
+                <option value="">Selecione...</option>
+                <option value="Solteiro">Solteiro</option>
+                <option value="Casado">Casado</option>
+                <option value="Divorciado">Divorciado</option>
+                <option value="Outro">Outro</option>
+            </select>
+
+            <div class="botao">
+                <button type="button" id="btn-cad">Cadastrar</button>
+                <button type="reset">Limpar</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
